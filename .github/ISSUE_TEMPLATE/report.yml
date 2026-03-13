@@ -1,0 +1,33 @@
+name: Report a concrete issue
+description: Report a factual mistake, broken example, or dangerous recommendation.
+title: "[issue] "
+labels:
+  - review-needed
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this only for concrete problems in the repository.
+        Do not use it for generic support requests or broad suggestions.
+  - type: textarea
+    id: location
+    attributes:
+      label: File and section
+      description: Point to the exact file and section.
+      placeholder: SKILL.md, VPS Hardening Quick Checklist, SSH Hardening
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Explain the exact mistake or dangerous advice.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add logs, docs, reproduction steps, or technical reasoning.
+    validations:
+      required: true
